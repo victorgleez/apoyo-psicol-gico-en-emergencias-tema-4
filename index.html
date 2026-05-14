@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T4 - Principios de la Atención Psicológica</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#0f1117;color:#e8e8e8;line-height:1.6;}
+.hero{background:linear-gradient(135deg,#1a1505 0%,#0f1a05 100%);padding:2.5rem 2rem 1.5rem;text-align:center;border-bottom:1px solid #2a3a10;}
+.hero h1{font-size:2rem;font-weight:800;background:linear-gradient(90deg,#86efac,#fbbf24,#5eead4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:.4rem;}
+.hero p{color:#94a3b8;font-size:.95rem;}
+.nav{display:flex;flex-wrap:wrap;gap:.4rem;padding:.8rem 1.5rem;background:#161b2e;border-bottom:1px solid #2a2f4a;position:sticky;top:0;z-index:100;}
+.nav a{font-size:.75rem;padding:.25rem .7rem;border-radius:999px;background:#1e2440;color:#94a3b8;text-decoration:none;border:1px solid #2a3050;transition:all .2s;}
+.nav a:hover{background:#2a3260;color:#e2e8f0;}
+.container{max-width:960px;margin:0 auto;padding:1.5rem 1.2rem;}
+.section{background:#161b2e;border:1px solid #2a3050;border-radius:16px;margin-bottom:1.5rem;overflow:hidden;}
+.sh{padding:.85rem 1.25rem;display:flex;align-items:center;gap:.65rem;border-bottom:1px solid #2a3050;}
+.sn{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;flex-shrink:0;}
+.st{font-size:1.05rem;font-weight:700;}
+.sb{padding:1.25rem 1.5rem;}
+.s-ve .sh{background:#0a1505;} .s-ve .sn{background:#3B6D11;color:#fff;} .s-ve .st{color:#86efac;}
+.s-az .sh{background:#0a1525;} .s-az .sn{background:#185FA5;color:#fff;} .s-az .st{color:#6fb3f7;}
+.s-am .sh{background:#160e04;} .s-am .sn{background:#854F0B;color:#fff;} .s-am .st{color:#fbbf24;}
+.s-ro .sh{background:#1a0505;} .s-ro .sn{background:#A32D2D;color:#fff;} .s-ro .st{color:#f87171;}
+.s-mo .sh{background:#120e20;} .s-mo .sn{background:#534AB7;color:#fff;} .s-mo .st{color:#c4b5fd;}
+.s-co .sh{background:#170805;} .s-co .sn{background:#993C1D;color:#fff;} .s-co .st{color:#fb923c;}
+.s-pk .sh{background:#1a0520;} .s-pk .sn{background:#7C3AED;color:#fff;} .s-pk .st{color:#e879f9;}
+.s-tl .sh{background:#051510;} .s-tl .sn{background:#0F6E56;color:#fff;} .s-tl .st{color:#5eead4;}
+.mnemo{background:#1e2440;border:2px solid #3a4080;border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0;text-align:center;}
+.mnemo-l{font-size:.68rem;color:#64748b;text-transform:uppercase;letter-spacing:2px;margin-bottom:.4rem;}
+.mnemo-w{font-size:1.4rem;font-weight:900;letter-spacing:2px;color:#a78bfa;}
+.mnemo-e{font-size:.82rem;color:#94a3b8;margin-top:.35rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:.65rem;margin:.8rem 0;}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin:.8rem 0;}
+.card{background:#1e2440;border:1px solid #2a3050;border-radius:10px;padding:.8rem .9rem;}
+.ct{font-weight:700;font-size:.86rem;margin-bottom:.25rem;}
+.cb{font-size:.8rem;color:#94a3b8;line-height:1.5;}
+.c-ve .ct{color:#86efac;} .c-az .ct{color:#6fb3f7;} .c-am .ct{color:#fbbf24;}
+.c-ro .ct{color:#f87171;} .c-mo .ct{color:#c4b5fd;} .c-co .ct{color:#fb923c;}
+.c-pk .ct{color:#e879f9;} .c-tl .ct{color:#5eead4;}
+.alert{border-radius:8px;padding:.7rem .9rem;margin:.65rem 0;font-size:.83rem;border-left:3px solid;}
+.ai{background:#0d1f3a;border-color:#185FA5;color:#93c5fd;}
+.aw{background:#1a0e04;border-color:#d97706;color:#fcd34d;}
+.ao{background:#0a1405;border-color:#3B6D11;color:#86efac;}
+.ar{background:#1a0505;border-color:#A32D2D;color:#fca5a5;}
+h3{color:#e2e8f0;font-size:.9rem;margin:1rem 0 .5rem;font-weight:700;}
+p{margin-bottom:.55rem;font-size:.88rem;color:#cbd5e1;}
+ul{padding-left:1.1rem;margin-bottom:.55rem;}
+li{font-size:.84rem;color:#94a3b8;margin-bottom:.2rem;}
+strong{color:#e2e8f0;font-weight:700;}
+em{color:#a78bfa;font-style:italic;}
+.tag{display:inline-block;padding:.15rem .5rem;border-radius:999px;font-size:.72rem;font-weight:600;margin:.12rem;}
+.t-ro{background:#7f1d1d;color:#fecaca;} .t-az{background:#1e3a8a;color:#bfdbfe;}
+.t-ve{background:#14532d;color:#bbf7d0;} .t-am{background:#78350f;color:#fde68a;}
+.t-mo{background:#4c1d95;color:#ddd6fe;} .t-co{background:#7c2d12;color:#fed7aa;}
+.t-pk{background:#701a75;color:#f5d0fe;} .t-tl{background:#064e3b;color:#99f6e4;}
+table{width:100%;border-collapse:collapse;font-size:.82rem;margin:.8rem 0;}
+th{background:#1e2440;color:#94a3b8;padding:.5rem .8rem;text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:1px;}
+td{padding:.5rem .8rem;border-top:1px solid #2a3050;vertical-align:top;}
+tr:hover td{background:#1a1f35;}
+.badge{display:inline-block;padding:.12rem .45rem;border-radius:4px;font-size:.7rem;font-weight:700;background:#7c3aed;color:#ede9fe;margin-left:.3rem;}
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>🎯 T4 · Principios de la Atención Psicológica</h1>
+  <p>Resumen nemotécnico completo · APSE04 · 73 páginas condensadas · El tema más extenso</p>
+</div>
+<nav class="nav">
+  <a href="#s1">Factores impacto</a>
+  <a href="#s2">Fases reacciones</a>
+  <a href="#s3">Objetivos primera ayuda</a>
+  <a href="#s4">Principios actuación</a>
+  <a href="#s5">Casos particulares</a>
+  <a href="#s6">Intento autolítico</a>
+  <a href="#s7">Paciente violento</a>
+  <a href="#s8">Trastornos mentales</a>
+</nav>
+<div class="container">
+
+<!-- S1 FACTORES IMPACTO -->
+<div class="section s-ve" id="s1">
+  <div class="sh"><div class="sn">1</div><div class="st">Factores que Influyen en el Impacto Psicosocial</div></div>
+  <div class="sb">
+    <div class="mnemo">
+      <div class="mnemo-l">3 Factores que determinan el impacto</div>
+      <div class="mnemo-w">N · V · E</div>
+      <div class="mnemo-e"><strong>N</strong>aturaleza del acontecimiento · <strong>V</strong>íctima/Personalidad · <strong>E</strong>ntorno y circunstancias</div>
+    </div>
+    <div class="grid">
+      <div class="card c-ve"><div class="ct">Naturaleza del acontecimiento</div><div class="cb">Mayor impacto si: <strong>inesperado</strong> (no da tiempo a estrategias) · <strong>colectivo</strong> (al estrés individual se suma la preocupación por otros) · <strong>duradero.</strong></div></div>
+      <div class="card c-ve"><div class="ct">Personalidad de la Víctima</div><div class="cb">Historial previo, edad (jóvenes más vulnerables), género (mujeres más responsabilidad familiar), dependencia emocional, sentimientos de minusvalía.</div></div>
+      <div class="card c-ve"><div class="ct">Entorno y Circunstancias</div><div class="cb">No es lo mismo un accidente en la ciudad (recursos cerca) que en montaña (recursos lejos). Zonas pobres siempre se ven más afectadas.</div></div>
+    </div>
+    <div class="alert aw"><strong>Trampa:</strong> ¿Qué causa más ansiedad: emergencia individual o colectiva? → <strong>COLECTIVA</strong> (al estrés de la situación individual se suma la preocupación por las otras personas afectadas).</div>
+    <p>Recuerda: <em>no existen dos personas iguales ni dos situaciones iguales.</em> Cada emergencia es única y particular.</p>
+  </div>
+</div>
+
+<!-- S2 FASES REACCIONES -->
+<div class="section s-az" id="s2">
+  <div class="sh"><div class="sn">2</div><div class="st">Fases de las Reacciones Psicológicas post-Emergencia</div></div>
+  <div class="sb">
+    <p>Las respuestas psicológicas varían con el tiempo. <strong>El TES actúa SOLO en la Fase 1 (primeras 72h)</strong>. El resto las realiza el especialista.</p>
+    <table>
+      <tr><th>Fase</th><th>Tiempo</th><th>Respuestas psicológicas</th><th>Intervenciones</th></tr>
+      <tr><td><strong style="color:#86efac">FASE 1</strong><br><span style="font-size:.72rem">← TU ZONA</span></td><td>Primeras 72h</td><td>Crisis emocionales, confusión/susto/apatía, excitación o parálisis por temor, ansiedad, negación</td><td>Evaluación de daños, socorro, satisfacción necesidades básicas, <strong>primera ayuda psicológica</strong></td></tr>
+      <tr><td><strong>FASE 2</strong></td><td>72h → 1er mes</td><td>Miedo, tristeza, aflicción. Inicio del duelo. Irritabilidad, insomnio, ↓ apetito. Problemas laborales/interpersonales.</td><td>Red social, detección de grupos en riesgo, intervenciones psicosociales individuales y grupales</td></tr>
+      <tr><td><strong>FASE 3</strong></td><td>2-3 meses</td><td colspan="2">El especialista. No compete al TES.</td></tr>
+      <tr><td><strong>FASE 4</strong></td><td>>3 meses</td><td colspan="2">El especialista. No compete al TES.</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- S3 OBJETIVOS -->
+<div class="section s-am" id="s3">
+  <div class="sh"><div class="sn">3</div><div class="st">Objetivos de la Primera Ayuda Psicológica</div></div>
+  <div class="sb">
+    <p>Objetivo general: <strong>ayudar de forma inmediata a mitigar el impacto emocional</strong> que le produce la situación estresante.</p>
+    <ul>
+      <li>Satisfacer necesidades básicas y de supervivencia.</li>
+      <li>Reducir la tensión y la aflicción del paciente.</li>
+      <li>Contribuir a la toma de decisiones para resolver problemas urgentes.</li>
+      <li>Favorecer la ayuda mutua entre afectados.</li>
+      <li>Preservar una zona de seguridad interpersonal para las víctimas.</li>
+      <li>Facilitar el descanso de los pacientes.</li>
+      <li>Facilitar el contacto con familiares y amigos.</li>
+      <li>Ayudar a localizar y verificar el estado de sus seres queridos.</li>
+    </ul>
+    <h3>Actitudes que debes desarrollar</h3>
+    <ul>
+      <li>Actitud firme, serena, respetuosa y afectiva (no sumarte a su crisis).</li>
+      <li>Evita ser crítico con las víctimas (recuerda que su percepción está alterada).</li>
+      <li>Escucha activa.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- S4 PRINCIPIOS ACTUACIÓN -->
+<div class="section s-tl" id="s4">
+  <div class="sh"><div class="sn">4</div><div class="st">Principios Básicos para la Actuación en Emergencias</div></div>
+  <div class="sb">
+    <div class="alert ao">Recuerda: cada situación es única. Estos principios son orientativos y puedes tener que romperlos si la situación lo requiere.</div>
+    <h3>Principios Básicos I y II</h3>
+    <ul>
+      <li>Las <strong>necesidades básicas</strong> (agua, abrigo, techo) están directamente relacionadas con la primera ayuda emocional. Cubrirlas reduce estrés.</li>
+      <li><strong>Valora las reacciones</strong> para identificar quién necesita atención psicológica urgente.</li>
+      <li>La primera ayuda psicológica <strong>no debe interferir ni complicar</strong> la asistencia sanitaria.</li>
+      <li>El <strong>contacto físico</strong> (coger la mano, poner la mano en el hombro) provoca sensación inmediata de seguridad. Pero ten en cuenta culturas o personas que pueden incomodarse.</li>
+      <li>La <strong>calma es contagiosa</strong> (como el nerviosismo). Si actúas calmado, el afectado se tranquiliza.</li>
+      <li>La <strong>soledad crea sentimientos opresivos</strong>. Evita dejar sola a la persona. Si te tienes que ir, asegúrate de que alguien se quede.</li>
+      <li>Facilita que la persona <strong>se desahogue</strong>. El llanto puede aliviar. Protege su intimidad.</li>
+      <li>Las personas se sienten incómodas al expresar sentimientos ante extraños. Acompáñalas a un lugar con <strong>privacidad.</strong></li>
+      <li>Si pide información sobre su situación, explícalo <strong>sin palabras técnicas</strong>. Usa frases como: "Esto duele un poco", "Te vamos a entabrillar la pierna", "Vamos a subirte a la ambulancia".</li>
+      <li>Si pide información de otros afectados y no hay signos claros de fallecimiento: usa frases tranquilizadoras: <em>"En cuanto sepamos algo, ya se lo diremos"</em>, <em>"Está siendo atendido"</em>.</li>
+    </ul>
+    <div class="alert aw"><strong>Frases que DEBES EVITAR:</strong><br>❌ "Puedo imaginarme por lo que has pasado"<br>❌ "Hay que darse prisa" / "Tenemos que llegar lo antes posible"<br>✅ "Debe haber sido terrible" / "Debe ser muy duro para usted"</div>
+    <h3>Seguridad del TES con Paciente Violento</h3>
+    <ul>
+      <li>Disponer siempre de una <strong>vía de escape accesible, rápida y segura.</strong></li>
+      <li><strong>Nunca llegar por la espalda</strong> (puede interpretarlo como amenaza).</li>
+      <li>Mantener una <strong>distancia de seguridad mínima de un brazo.</strong></li>
+      <li><strong>No dar la espalda</strong> al agresor. Posición ligeramente de lado (menos superficie de ataque).</li>
+      <li>Evitar presencia de curiosos o medios de comunicación.</li>
+      <li>Si va armado: <strong>avisar a la policía</strong>. Jamás intervenir sin que sea totalmente imprescindible. No coger el arma. Pedir que la deposite en el suelo.</li>
+    </ul>
+    <div class="alert ar"><strong>CLAVE:</strong> Si se trata de un intento autolítico, NO te acerques por detrás. Jamás intentar reducir a nadie que vaya armado.</div>
+    <div class="alert aw"><strong>Trampa:</strong> ¿Qué NO debes hacer por seguridad al llegar? → Opción correcta del examen: Si hay intento autolítico, NO acercarte por detrás y sujetarlo para que no se autolesione.</div>
+  </div>
+</div>
+
+<!-- S5 CASOS PARTICULARES -->
+<div class="section s-mo" id="s5">
+  <div class="sh"><div class="sn">5</div><div class="st">Ayuda Psicológica en Casos Particulares</div></div>
+  <div class="sb">
+    <div class="mnemo">
+      <div class="mnemo-l">Los 6 tipos de casos particulares</div>
+      <div class="mnemo-w">AG · DES · IA · CA · TM · SUS</div>
+      <div class="mnemo-e"><strong>Ag</strong>itadas · <strong>Des</strong>orientadas · <strong>I</strong>ntento <strong>A</strong>utolítico · <strong>C</strong>onductas <strong>A</strong>gresivas · <strong>T</strong>rastornos <strong>M</strong>entales · <strong>Sus</strong>tancias</div>
+    </div>
+    <div class="grid">
+      <div class="card c-mo"><div class="ct">Personas Agitadas</div><div class="cb">Hiperactividad, habla atropellada. <em>NO confundir con conducta agresiva.</em><br>✅ Tono de voz conciliador (si subes la voz, él también).<br>✅ Dale una tarea sencilla para canalizar su movimiento.<br>✅ Si ya está en "tempestad de movimientos": reducir de forma NO violenta.</div></div>
+      <div class="card c-mo"><div class="ct">Personas Desorientadas</div><div class="cb">Causas: Alzheimer/demencia o traumatismo. Puede ser espacial o temporal.<br>✅ Contacto físico (cogerle las manos).<br>✅ Usar referencias permanentes (iglesia, colegio, señales de tráfico) para reorientar.</div></div>
+      <div class="card c-mo"><div class="ct">Conductas Agresivas</div><div class="cb">Aplica medidas de seguridad del TES.<br>✅ Distancia mínima: un brazo.<br>✅ Posición: ligeramente de lado.<br>✅ Nunca dar la espalda.<br>✅ Vía de escape siempre accesible.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- S6 INTENTO AUTOLÍTICO -->
+<div class="section s-ro" id="s6">
+  <div class="sh"><div class="sn">6</div><div class="st">Actuación ante Intento Autolítico (Suicidio) <span class="badge">EXAMEN</span></div></div>
+  <div class="sb">
+    <div class="alert ai"><strong>2 reflexiones previas:</strong> 1) No eres omnipotente — jamás serás responsable de sus actos. 2) Tomar al suicida en serio aunque creas que "no lo va a hacer".</div>
+    <h3>Protocolo de actuación</h3>
+    <ul>
+      <li>Si eres el operador: <strong>mantenerlo al teléfono</strong> todo el tiempo posible hasta que lleguen los compañeros (así no piensa negativamente).</li>
+      <li>Al llegar al lugar: <strong>quitar la sirena y las luces</strong> para no asustarlo.</li>
+      <li>Habrá <strong>un único interlocutor</strong>. Si ya existe cuando llegas, deja que siga y ofrécete de apoyo.</li>
+      <li><strong>Presentarse y pedir su nombre</strong>. Si se niega a hablar, hablar de temas neutros; no atacar directamente el problema.</li>
+      <li><strong>Nunca juzgar</strong> ni efectuar reproches.</li>
+      <li>Puedes intentar <strong>negociar:</strong> "Yo me siento al lado de la puerta si tú te bajas de la baranda".</li>
+      <li>Si consigues que cambie de opinión: <strong>no abandonarlo</strong> hasta su ingreso hospitalario (puede cambiar de opinión de nuevo).</li>
+      <li>Antes de hablar: obtener la mayor información posible de familiares/vecinos y averiguar su <strong>medicación.</strong></li>
+      <li>Si hay familiar que quiere ver: aceptar, <strong>excepto si hay sospechas de abusos o maltratos.</strong></li>
+    </ul>
+    <div class="alert ar"><strong>IMPORTANTE:</strong> El suicida que llama a la policía/bomberos puede que realmente no quiera morir, PERO SIEMPRE debes actuar con el máximo rigor. Puede dañarse o caerse accidentalmente.</div>
+  </div>
+</div>
+
+<!-- S7 PACIENTE VIOLENTO -->
+<div class="section s-co" id="s7">
+  <div class="sh"><div class="sn">7</div><div class="st">Personas Depresivas y Esquizofrénicas</div></div>
+  <div class="sb">
+    <div class="grid-2">
+      <div class="card c-co"><div class="ct">Personas Depresivas</div><div class="cb">Sentimiento de desesperanza. Alta probabilidad de intento autolítico. <br>✅ Puedes preguntar sobre suicidio sin temor (no le das ideas).<br>❌ No intentar contagiarles entusiasmo (su dolor es profundo y persistente).<br>✅ Actúa de forma comprensiva y afectuosa pero <em>sin llegar al mimo.</em><br>✅ No des demasiadas órdenes; hazlas en forma de petición.</div></div>
+      <div class="card c-co"><div class="ct">Personas Esquizofrénicas</div><div class="cb">Delirios (interpretaciones de sus alucinaciones), alucinaciones (falsas percepciones — ver/oír/oler cosas inexistentes) y paranoia (desconfianza enfermiza).<br>✅ No es necesariamente más violenta que cualquier otra persona.<br>⚠ El peligro está en que no sabes qué papel desempeñas en sus alucinaciones.</div></div>
+    </div>
+    <h3>Personas Maníacas <span class="badge">conocer</span></h3>
+    <p>Gran euforia, hiperactividad. Euforia elevada que puede derivar en estados extremos. Actúa con calma y distancia adecuada.</p>
+    <h3>Crisis Histrónicas y Crisis de Ansiedad</h3>
+    <p><span class="tag t-co">Histrónica</span> Busca la atención del entorno. Muy dramática. Aléjala de curiosos.<br>
+    <span class="tag t-co">Crisis de ansiedad</span> Síntomas similares a infarto: taquicardia, dificultad respiratoria. Muy angustiante para quien la sufre aunque no sea peligrosa para su vida.</p>
+    <div class="alert ai"><strong>Para conocer el trastorno:</strong> Lo más útil es averiguar la <strong>medicación</strong> que toma (los familiares suelen decir genéricamente "tiene depresión" aunque no sea correcto).</div>
+  </div>
+</div>
+
+<!-- S8 TRASTORNOS MENTALES -->
+<div class="section s-pk" id="s8">
+  <div class="sh"><div class="sn">8</div><div class="st">Actuación ante Consumo de Sustancias</div></div>
+  <div class="sb">
+    <p>El consumo de alcohol u otras drogas puede generar conductas agresivas o desinhibición. <strong>Tu función no es diagnosticar</strong> sino actuar respondiendo a la conducta observada.</p>
+    <ul>
+      <li>Mantén calma y distancia de seguridad.</li>
+      <li>No confrontes directamente sobre el consumo.</li>
+      <li>Habla lentamente y con frases claras y cortas.</li>
+      <li>Aplica los mismos principios de seguridad que con paciente violento.</li>
+    </ul>
+    <div class="alert aw"><strong>Nota examen:</strong> El TES NUNCA hace diagnóstico psicológico. Su función es actuar respondiendo a la conducta observada.</div>
+  </div>
+</div>
+
+<div style="text-align:center;padding:1.5rem 0 .5rem;color:#4a5568;font-size:.75rem;">
+  Resumen basado íntegramente en APSE04 · APOYO PSICOLÓGICO EN SITUACIONES DE EMERGENCIA
+</div>
+</div>
+</body>
+</html>
